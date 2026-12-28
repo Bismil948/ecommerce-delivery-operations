@@ -92,8 +92,6 @@ Ecommerce_Operations_Analysis/
 ├── notebooks/
 │   └── 01_data_exploration.ipynb
 │
-├── sql/
-│
 ├── dashboard/
 │
 ├── reports/
