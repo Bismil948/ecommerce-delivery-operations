@@ -110,3 +110,7 @@ Ecommerce_Operations_Analysis/
 ## Conclusion
 
 This project demonstrates how e-commerce operational data can be transformed into actionable business insights. By identifying delivery bottlenecks, geographical variations, and customer satisfaction patterns, the analysis provides a foundation for improving delivery reliability and operational performance.
+
+## Dashboard Preview
+
+![E-commerce Delivery Dashboard](reports/dashboard.png)
