@@ -113,4 +113,6 @@ This project demonstrates how e-commerce operational data can be transformed int
 
 ## Dashboard Preview
 
+## Dashboard
+
 ![E-commerce Delivery Dashboard](reports/dashboard.png)
