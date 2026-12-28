@@ -1,0 +1,10 @@
+Metric,Value
+Total delivered orders,96478.0
+Late orders,7834.0
+Late delivery rate (%),8.12
+Average delivery time (days),12.56
+Average approval time (days),0.4
+Average dispatch time (days),2.85
+Average transit time (days),9.36
+Average review score - Late,2.56
+Average review score - On Time,4.29
